@@ -1,0 +1,28 @@
+{
+  "files": {
+    "main.css": "/static/css/main.6bb1ef05.css",
+    "main.js": "/static/js/main.3d65839f.js",
+    "static/js/453.e308146f.chunk.js": "/static/js/453.e308146f.chunk.js",
+    "static/media/hero-bg.jpg": "/static/media/hero-bg.b8e12f2e72b502a5488a.jpg",
+    "static/media/fresh-food.jpg": "/static/media/fresh-food.f9cd00cae747ce16b0ee.jpg",
+    "static/media/seo.jpg": "/static/media/seo.6bcd3f1167b406ea1f61.jpg",
+    "static/media/screens.jpg": "/static/media/screens.0a86655b7e4e2f075a26.jpg",
+    "static/media/restaurant-japonais.jpg": "/static/media/restaurant-japonais.12050b46a3cca523c6c9.jpg",
+    "static/media/coder.jpg": "/static/media/coder.e936b864e20943704d2a.jpg",
+    "static/media/banner.jpg": "/static/media/banner.55f7c897ddbeb816abb9.jpg",
+    "static/media/anonym2.png": "/static/media/anonym2.507d2130cadca9e0f1c6.png",
+    "static/media/john-doe-about.jpg": "/static/media/john-doe-about.07bb2b3f66fb2530c208.jpg",
+    "static/media/espace-bien-etre.jpg": "/static/media/espace-bien-etre.f6f025ed9a6d4d00b431.jpg",
+    "index.html": "/index.html",
+    "static/media/brush.svg": "/static/media/brush.b2aad4e82164ac053547df37a87c6243.svg",
+    "static/media/code-slash.svg": "/static/media/code-slash.cd1be45854da7cd8099d9f48abeb69ec.svg",
+    "static/media/search.svg": "/static/media/search.582e6fdae2c59f4e7b41bc2c538877cd.svg",
+    "main.6bb1ef05.css.map": "/static/css/main.6bb1ef05.css.map",
+    "main.3d65839f.js.map": "/static/js/main.3d65839f.js.map",
+    "453.e308146f.chunk.js.map": "/static/js/453.e308146f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6bb1ef05.css",
+    "static/js/main.3d65839f.js"
+  ]
+}

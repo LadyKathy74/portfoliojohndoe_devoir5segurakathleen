@@ -1,0 +1,10 @@
+.home-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.section {
+  margin: 40px 0; /* espace vertical égal entre chaque composant */
+  width: 100%;
+}
